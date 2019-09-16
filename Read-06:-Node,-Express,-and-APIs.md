@@ -1,5 +1,3 @@
-# Read 06: Node, Express, and APIs
-
 ## What is Node.js?
 
 * Node.js is an event-based, non-blocking, asynchronous I/O framework that uses Google’s V8 JavaScript engine and libuv library.
