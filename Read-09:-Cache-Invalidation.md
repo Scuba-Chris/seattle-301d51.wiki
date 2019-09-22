@@ -55,7 +55,7 @@ for (var i = 0; i < numbers.length; i++) {
 
 console.log(evenNumbers); // (6) [0, 2, 4, 6, 8, 10]
 
-###Map
+### Map
 
 * method transforms a collection by applying a function to all of its elements and building a new collection from the returned values.
 
@@ -71,6 +71,7 @@ for (var i = 0; i < people.length; i++) {
   var sentence = people[i].name + " is " + people[i].age + " years old";
   peopleSentences.push(sentence);
 }
+
 ---
 const makeSentence = (person) => `${person.name} is ${person.age} years old`;
 
@@ -80,6 +81,7 @@ peopleSentences(people);
 // ['TK is 26 years old', 'Kaio is 10 years old', 'Kazumi is 30 years old']
 
 console.log(peopleSentences); // ['TK is 26 years old', 'Kaio is 10 years old', 'Kazumi is 30 years old']
+
 ---
 let values = [1, 2, 3, -4, 5];
 
@@ -104,6 +106,7 @@ const sumAmount = (currentTotalAmount, order) => currentTotalAmount + order.amou
 const getTotalAmount = (shoppingCart) => shoppingCart.reduce(sumAmount, 0);
 
 getTotalAmount(shoppingCart); // 120
+
 ---
 const getAmount = (order) => order.amount;
 const sumAmount = (acc, amount) => acc + amount;
@@ -115,6 +118,7 @@ function getTotalAmount(shoppingCart) {
 }
 
 getTotalAmount(shoppingCart); // 120
+
 ---
 let shoppingCart = [
   { productTitle: "Functional Programming", type: "books", amount: 10 },
