@@ -12,11 +12,11 @@
 
 < h2 >Loop< /h2 
 
-<ul>
-    <% drinks.forEach(function(drink) { %>
-        <li><%= drink.name %> - <%= drink.drunkness %></li>
-    <% }); %>
-</ul>
+<ul
+    <% drinks.forEach(function(drink) { %
+        <li><%= drink.name %> - <%= drink.drunkness %></li
+    <% }); %
+</ul
 
 * EJS lets build applications quickly, when we don't need anything too complex. By using partials and having the ability to easily pass variables to our views, we can build some great applications quickly.
 
