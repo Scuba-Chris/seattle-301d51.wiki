@@ -14,7 +14,7 @@
 
 <ul
     <% drinks.forEach(function(drink) { %
-        <li><%= drink.name %> - <%= drink.drunkness %></li
+        <li><%= drink.name % - <%= drink.drunkness %></li
     <% }); %
 </ul
 
