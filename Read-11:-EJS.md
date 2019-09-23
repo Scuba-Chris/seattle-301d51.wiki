@@ -10,9 +10,7 @@
 
 ### Looping Over Data
 
-<!-- views/pages/index.ejs -->
-
-<h2>Loop</h2>
+< h2 >Loop< /h2 
 
 <ul>
     <% drinks.forEach(function(drink) { %>
